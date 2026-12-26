@@ -2,9 +2,10 @@
 
 An offline-first, browser-only turn-based hex-grid strategy game set across a 40×22 relief map of 29 Himalayan strongholds.
 
-![Campaign Map](docs/screenshots/campaign-map.png)
-![Battle & Unit Inspection](docs/screenshots/combat-and-inspection.png)
-![Banner Designer](docs/screenshots/banner-designer.png)
+<img width="1920" height="945" alt="image" src="https://github.com/user-attachments/assets/51843836-3860-4ae4-9e91-56156a7eecaa" />
+<img width="1920" height="945" alt="image" src="https://github.com/user-attachments/assets/551a4fb2-abc6-4a8e-bbe1-d1c631bb11dd" />
+<img width="1920" height="945" alt="image" src="https://github.com/user-attachments/assets/d2ddb7b9-5a8c-4551-9353-aa2d99b7108f" />
+
 
 ---
 
