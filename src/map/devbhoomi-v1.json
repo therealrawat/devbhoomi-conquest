@@ -1,0 +1,1122 @@
+{
+    "id": "devbhoomi-v1",
+    "name": "Devbhoomi: The Five Kingdoms",
+    "version": 1,
+    "orientation": "pointy-top",
+    "coordinateSystem": "axial",
+    "offsetToAxial": "q = col - Math.floor(row / 2); r = row",
+    "cols": 40,
+    "rows": 22,
+    "backgroundImage": "./assets/maps/devbhoomi-v1.webp",
+    "conquestTarget": 18,
+    "crownHoldRounds": 5,
+    "capitalsToWin": 4,
+    "defaultMoveBonus": 1,
+    "incomeNote": "bonusIncome stores province-specialty bonuses only; economy.ts adds Capital (+25G/+15M/+10I) via isCapital and Crown Seat (+40G/+10M/+15I) via isCrownSeat.",
+    "houses": [
+        {
+            "id": "paurava",
+            "name": "House Paurava",
+            "realm": "Western Marches",
+            "motto": "Through Cedar and Gorge",
+            "color": "#2a7b76",
+            "borderColor": "#174845",
+            "accentColor": "#93dcd5",
+            "emblem": "cedar_sword",
+            "capitalId": "barahat",
+            "terrainPerk": "Forest & Gorge defense +15%",
+            "signatureUnitName": "Gorge Dhanurdhar"
+        },
+        {
+            "id": "katyuri",
+            "name": "House Katyuri",
+            "realm": "The High Crowns",
+            "motto": "First Carved, Last Broken",
+            "color": "#9bb0bf",
+            "borderColor": "#5c7080",
+            "accentColor": "#e6f0f5",
+            "emblem": "stone_trident",
+            "capitalId": "joshimath",
+            "terrainPerk": "High-alpine fortification & shrine defense +20%",
+            "signatureUnitName": "Shikhara Stoneguard"
+        },
+        {
+            "id": "panwar",
+            "name": "House Panwar",
+            "realm": "Fifty-Two Garhs",
+            "motto": "Fifty-Two Stones, One Crown",
+            "color": "#a84a42",
+            "borderColor": "#6e2924",
+            "accentColor": "#e29a90",
+            "emblem": "solar_eagle",
+            "capitalId": "chandpur_garh",
+            "terrainPerk": "Siege & ridge stronghold upkeep -15%",
+            "signatureUnitName": "Garhwal Champions"
+        },
+        {
+            "id": "chand",
+            "name": "House Chand",
+            "realm": "Eastern Moon-Keeps",
+            "motto": "Under the Rising Moon",
+            "color": "#c99b44",
+            "borderColor": "#87621d",
+            "accentColor": "#f2d68b",
+            "emblem": "crescent_moon",
+            "capitalId": "almora",
+            "terrainPerk": "Hill iron & terraced trade income +15%",
+            "signatureUnitName": "Kumaon Ridge Rangers"
+        },
+        {
+            "id": "kuninda",
+            "name": "House Kuninda",
+            "realm": "The Southern Gates",
+            "motto": "Nothing Climbs Unpaid",
+            "color": "#6b8a58",
+            "borderColor": "#415933",
+            "accentColor": "#b8d6a3",
+            "emblem": "river_lotus",
+            "capitalId": "haridwar",
+            "terrainPerk": "Valley gold & manpower yield +20%",
+            "signatureUnitName": "Mayapuri Wardens"
+        }
+    ],
+    "provinceLegend": {
+        "A": "barahat",
+        "B": "harsil",
+        "C": "chakrata",
+        "D": "lakhamandal",
+        "E": "tehri",
+        "F": "joshimath",
+        "G": "badrinath",
+        "H": "kedarnath",
+        "I": "tapovan",
+        "J": "mana",
+        "K": "chandpur_garh",
+        "L": "rudraprayag",
+        "M": "karnaprayag",
+        "N": "devalgarh",
+        "O": "srinagar",
+        "P": "pauri",
+        "Q": "almora",
+        "R": "bageshwar",
+        "S": "ranikhet",
+        "T": "champawat",
+        "U": "pithoragarh",
+        "V": "askot",
+        "W": "haridwar",
+        "X": "kalsi",
+        "Y": "kalunga",
+        "Z": "rishikesh",
+        "a": "kotdwar",
+        "b": "govishana",
+        "c": "devprayag"
+    },
+    "terrainLegend": {
+        "~": "water",
+        "p": "plains",
+        "c": "coast",
+        "f": "forest",
+        "h": "hills",
+        "m": "mountains",
+        "r": "river_crossing"
+    },
+    "provinceRows": [
+        "CCCCCCBBBBBBBBBHHHHHHGGGGGGJJJJJIIIIIVVV",
+        "CCCCCBBBBBBBBBLHHHHHHGGGGGJJJJJIIIIIVVVV",
+        "CCCCCCBBBBBBBBLHHHHHHHGGGGGJJJJIIIIIVVVV",
+        "CCCCCCBBBBBBBBLHHHHHHFGGGGJJJIIIIIIVVVVV",
+        "CCCCCCCBBBBBBBLLHHHHHHFFGGGJJIIIIIIVVVVV",
+        "CCCCCCBBBBBBBLLLHHHHHFFFFGJJIIIIIVVVVVVV",
+        "CCCCCCCBBBBBBLLLLHHHHHFFFFFJIIIIIIVVVVVV",
+        "CCCCCCAAABBBLLLLLHHHHMFFFFFIIIIIVVVVVVVV",
+        "CCCCCCCAAAABLLLLKKHHMMMFFFFIIIIIVVVVVVVV",
+        "CCCCCCAAAAALLLLKKKKMMMMFFRRRRIQQVVVVVVVV",
+        "CCCCCCDAAAAANNLKKKKMMMMMFRRRRRQQQVVVVVVV",
+        "CCCDDDDDAAEENNNKKKPPMMMSSRRRRQQQQVVVVVVV",
+        "CCDDDDDDDAEEENNOOOPPPPSSSSRRRRQQQQUUUUUU",
+        "DDDDDDDDYYEEENNOOOPPPPSSSSRRRQQQQUUUUUUU",
+        "DDDDDDDDYYYEEENOOOcPPPSSSSSRRQTTTTUUUUUU",
+        "DDDDDDXYYYYEEZZZccccPSSSSSSRTTTTTUUUUUUU",
+        "DDDDDXXXXXYYEZZZZccccSSSSSSSbbTTTTUUUUUU",
+        "DDDXXXXXXXXYWWWWWcccaaaaaaabbbbTTTUUUUUU",
+        "DDXXXXXXXXXXWWWWWWccaaaaaaabbbbbbbTUUUUU",
+        "XXXXXXXXXXXXWWWWWWWaaaaaaaabbbbbbbUUUUUU",
+        "XXXXXXXXXXXXWWWWWWWWaaaaaaabbbbbbbbUUUUU",
+        "XXXXXXXXXXXWWWWWWWWaaaaaaaabbbbbbbbUUUUU"
+    ],
+    "terrainRows": [
+        "pphhhhhhrhhrhhhhmmffmfffrffhhmmhhfmmmfhf",
+        "rpfhhhphhmmmhrfmfmmmmfffhhrrhffhhhmmmhfh",
+        "rprhhhhhhhhhmmmmfmmmfmmffrhffhffhhhhmmmf",
+        "ppffhhhhhhhhhhmmmmfrrmmmffhfffffhffhfmmm",
+        "ppfhhhhhhhhhhhmmhrfmmmmmmmmfhhffrfhffhhm",
+        "pphfhhhhrhhhhrmhhmmmmmrmmrmffffffmfhhfff",
+        "ppphhhhhfhhhfhhhhhmmmmmrmmrmmmmhffhffhrh",
+        "pppphfhphhhhhfhhhhhhmmhhmmrrrmfffmmffrfr",
+        "ppppppfhrhpfhrhhhhhhhhfhhmfmmmmmmfffffrr",
+        "ppppppprppphhrhhhhhfhhhhrfmmmmmmmmmfffmf",
+        "pppppprppppphhpphhhhhhhhhmmmmfmmfmfmfffm",
+        "pppppppppppphhrpprrhrhhhhmmmmhfmhmffmrfm",
+        "ppppprpppppppppppfhhhhhhhhhhhfrfmhfrffmf",
+        "pppppppppppprppphhhhhhhhhhhhhhfhhhhmrmfm",
+        "ppprpppppppprppfpphhhhhhhhhhhhhhhhhmmmmm",
+        "pprpppppppppppppphhhhhhhhfhhhhprhhhhmmff",
+        "pppppppppppprpppppphhfhhhhhhhfhrhhhhhhhh",
+        "ppppppppppprppppppppppfhhhhhphhpphhhhhhh",
+        "pprppppppppppppppppppppfhhhhhpppphhhhhhh",
+        "pppppppppprpppppprpppppphhhhhpphhhhhhhhh",
+        "ppppppppppprppppppppppppppphppppphhhhpph",
+        "ppppppppppprppppppppppppppppppppphpphhhp"
+    ],
+    "provinces": [
+        {
+            "id": "barahat",
+            "name": "Barahat",
+            "isCapital": true,
+            "isCrownSeat": false,
+            "originalCulture": "elf",
+            "originalHouse": "paurava",
+            "hubColRow": {
+                "col": 8,
+                "row": 9
+            },
+            "hubCoord": {
+                "q": 4,
+                "r": 9
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 1,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "harsil",
+            "name": "Harsil",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "elf",
+            "originalHouse": "paurava",
+            "hubColRow": {
+                "col": 10,
+                "row": 6
+            },
+            "hubCoord": {
+                "q": 7,
+                "r": 6
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 10,
+                "iron": 5
+            }
+        },
+        {
+            "id": "chakrata",
+            "name": "Chakrata",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "elf",
+            "originalHouse": "paurava",
+            "hubColRow": {
+                "col": 4,
+                "row": 8
+            },
+            "hubCoord": {
+                "q": 0,
+                "r": 8
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 10
+            }
+        },
+        {
+            "id": "lakhamandal",
+            "name": "Lakhamandal",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "elf",
+            "originalHouse": "paurava",
+            "hubColRow": {
+                "col": 6,
+                "row": 12
+            },
+            "hubCoord": {
+                "q": 0,
+                "r": 12
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 10,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "tehri",
+            "name": "Tehri",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "elf",
+            "originalHouse": "paurava",
+            "hubColRow": {
+                "col": 11,
+                "row": 13
+            },
+            "hubCoord": {
+                "q": 5,
+                "r": 13
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 15,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "joshimath",
+            "name": "Joshimath",
+            "isCapital": true,
+            "isCrownSeat": false,
+            "originalCulture": "dwarf",
+            "originalHouse": "katyuri",
+            "hubColRow": {
+                "col": 24,
+                "row": 6
+            },
+            "hubCoord": {
+                "q": 21,
+                "r": 6
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 1,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "badrinath",
+            "name": "Badrinath",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "dwarf",
+            "originalHouse": "katyuri",
+            "hubColRow": {
+                "col": 25,
+                "row": 4
+            },
+            "hubCoord": {
+                "q": 23,
+                "r": 4
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 15,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "kedarnath",
+            "name": "Kedarnath",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "dwarf",
+            "originalHouse": "katyuri",
+            "hubColRow": {
+                "col": 19,
+                "row": 6
+            },
+            "hubCoord": {
+                "q": 16,
+                "r": 6
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 10
+            }
+        },
+        {
+            "id": "tapovan",
+            "name": "Tapovan",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "dwarf",
+            "originalHouse": "katyuri",
+            "hubColRow": {
+                "col": 29,
+                "row": 6
+            },
+            "hubCoord": {
+                "q": 26,
+                "r": 6
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 10,
+                "iron": 10
+            }
+        },
+        {
+            "id": "mana",
+            "name": "Mana",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "dwarf",
+            "originalHouse": "katyuri",
+            "hubColRow": {
+                "col": 27,
+                "row": 4
+            },
+            "hubCoord": {
+                "q": 25,
+                "r": 4
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 10,
+                "manpower": 0,
+                "iron": 10
+            }
+        },
+        {
+            "id": "chandpur_garh",
+            "name": "Chandpur Garh",
+            "isCapital": true,
+            "isCrownSeat": false,
+            "originalCulture": "raider",
+            "originalHouse": "panwar",
+            "hubColRow": {
+                "col": 17,
+                "row": 10
+            },
+            "hubCoord": {
+                "q": 12,
+                "r": 10
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 1,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "rudraprayag",
+            "name": "Rudraprayag",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "raider",
+            "originalHouse": "panwar",
+            "hubColRow": {
+                "col": 14,
+                "row": 8
+            },
+            "hubCoord": {
+                "q": 10,
+                "r": 8
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 10,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "karnaprayag",
+            "name": "Karnaprayag",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "raider",
+            "originalHouse": "panwar",
+            "hubColRow": {
+                "col": 20,
+                "row": 9
+            },
+            "hubCoord": {
+                "q": 16,
+                "r": 9
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 10
+            }
+        },
+        {
+            "id": "devalgarh",
+            "name": "Devalgarh",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "raider",
+            "originalHouse": "panwar",
+            "hubColRow": {
+                "col": 13,
+                "row": 12
+            },
+            "hubCoord": {
+                "q": 7,
+                "r": 12
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 5,
+                "manpower": 10,
+                "iron": 0
+            }
+        },
+        {
+            "id": "srinagar",
+            "name": "Srinagar",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "raider",
+            "originalHouse": "panwar",
+            "hubColRow": {
+                "col": 16,
+                "row": 13
+            },
+            "hubCoord": {
+                "q": 10,
+                "r": 13
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 15,
+                "manpower": 10,
+                "iron": 0
+            }
+        },
+        {
+            "id": "pauri",
+            "name": "Pauri",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "raider",
+            "originalHouse": "panwar",
+            "hubColRow": {
+                "col": 19,
+                "row": 12
+            },
+            "hubCoord": {
+                "q": 13,
+                "r": 12
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 10,
+                "iron": 5
+            }
+        },
+        {
+            "id": "almora",
+            "name": "Almora",
+            "isCapital": true,
+            "isCrownSeat": false,
+            "originalCulture": "human",
+            "originalHouse": "chand",
+            "hubColRow": {
+                "col": 31,
+                "row": 12
+            },
+            "hubCoord": {
+                "q": 25,
+                "r": 12
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 1,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "bageshwar",
+            "name": "Bageshwar",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "human",
+            "originalHouse": "chand",
+            "hubColRow": {
+                "col": 27,
+                "row": 11
+            },
+            "hubCoord": {
+                "q": 22,
+                "r": 11
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 10,
+                "manpower": 0,
+                "iron": 10
+            }
+        },
+        {
+            "id": "ranikhet",
+            "name": "Ranikhet",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "human",
+            "originalHouse": "chand",
+            "hubColRow": {
+                "col": 24,
+                "row": 14
+            },
+            "hubCoord": {
+                "q": 17,
+                "r": 14
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 15,
+                "iron": 0
+            }
+        },
+        {
+            "id": "champawat",
+            "name": "Champawat",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "human",
+            "originalHouse": "chand",
+            "hubColRow": {
+                "col": 31,
+                "row": 15
+            },
+            "hubCoord": {
+                "q": 24,
+                "r": 15
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 10,
+                "manpower": 0,
+                "iron": 5
+            }
+        },
+        {
+            "id": "pithoragarh",
+            "name": "Pithoragarh",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "human",
+            "originalHouse": "chand",
+            "hubColRow": {
+                "col": 35,
+                "row": 14
+            },
+            "hubCoord": {
+                "q": 28,
+                "r": 14
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 15
+            }
+        },
+        {
+            "id": "askot",
+            "name": "Askot",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "human",
+            "originalHouse": "chand",
+            "hubColRow": {
+                "col": 35,
+                "row": 10
+            },
+            "hubCoord": {
+                "q": 30,
+                "r": 10
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 15
+            }
+        },
+        {
+            "id": "haridwar",
+            "name": "Haridwar",
+            "isCapital": true,
+            "isCrownSeat": false,
+            "originalCulture": "human",
+            "originalHouse": "kuninda",
+            "hubColRow": {
+                "col": 15,
+                "row": 18
+            },
+            "hubCoord": {
+                "q": 6,
+                "r": 18
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 1,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "kalsi",
+            "name": "Kalsi",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "human",
+            "originalHouse": "kuninda",
+            "hubColRow": {
+                "col": 8,
+                "row": 17
+            },
+            "hubCoord": {
+                "q": 0,
+                "r": 17
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 15,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "kalunga",
+            "name": "Kalunga",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "human",
+            "originalHouse": "kuninda",
+            "hubColRow": {
+                "col": 9,
+                "row": 15
+            },
+            "hubCoord": {
+                "q": 2,
+                "r": 15
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 15,
+                "iron": 0
+            }
+        },
+        {
+            "id": "rishikesh",
+            "name": "Rishikesh",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "human",
+            "originalHouse": "kuninda",
+            "hubColRow": {
+                "col": 15,
+                "row": 16
+            },
+            "hubCoord": {
+                "q": 7,
+                "r": 16
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 10,
+                "manpower": 10,
+                "iron": 0
+            }
+        },
+        {
+            "id": "kotdwar",
+            "name": "Kotdwar",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "human",
+            "originalHouse": "kuninda",
+            "hubColRow": {
+                "col": 23,
+                "row": 19
+            },
+            "hubCoord": {
+                "q": 14,
+                "r": 19
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 10,
+                "manpower": 5,
+                "iron": 5
+            }
+        },
+        {
+            "id": "govishana",
+            "name": "Govishana",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "human",
+            "originalHouse": "kuninda",
+            "hubColRow": {
+                "col": 30,
+                "row": 18
+            },
+            "hubCoord": {
+                "q": 21,
+                "r": 18
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 20,
+                "manpower": 10,
+                "iron": 0
+            }
+        },
+        {
+            "id": "devprayag",
+            "name": "Devprayag",
+            "isCapital": false,
+            "isCrownSeat": true,
+            "originalCulture": null,
+            "originalHouse": null,
+            "hubColRow": {
+                "col": 17,
+                "row": 15
+            },
+            "hubCoord": {
+                "q": 10,
+                "r": 15
+            },
+            "buildings": {
+                "keep": 2,
+                "military": 0,
+                "economy": 0,
+                "fortification": 2
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 0
+            }
+        }
+    ],
+    "initialLegions": [
+        {
+            "culture": "elf",
+            "house": "paurava",
+            "name": "1st Barahat Sentinels",
+            "type": "infantry",
+            "coord": {
+                "q": 4,
+                "r": 9
+            },
+            "attachCommander": true
+        },
+        {
+            "culture": "elf",
+            "house": "paurava",
+            "name": "Tehri Gorge Guard",
+            "type": "ranged",
+            "coord": {
+                "q": 5,
+                "r": 13
+            },
+            "attachCommander": false
+        },
+        {
+            "culture": "dwarf",
+            "house": "katyuri",
+            "name": "1st Katyuri Stoneguard",
+            "type": "infantry",
+            "coord": {
+                "q": 21,
+                "r": 6
+            },
+            "attachCommander": true
+        },
+        {
+            "culture": "dwarf",
+            "house": "katyuri",
+            "name": "Kedarnath Shrine Wardens",
+            "type": "heavy",
+            "coord": {
+                "q": 16,
+                "r": 6
+            },
+            "attachCommander": false
+        },
+        {
+            "culture": "raider",
+            "house": "panwar",
+            "name": "1st Chandpur Spearhost",
+            "type": "infantry",
+            "coord": {
+                "q": 12,
+                "r": 10
+            },
+            "attachCommander": true
+        },
+        {
+            "culture": "raider",
+            "house": "panwar",
+            "name": "Karnaprayag Bridge Watch",
+            "type": "ranged",
+            "coord": {
+                "q": 16,
+                "r": 9
+            },
+            "attachCommander": false
+        },
+        {
+            "culture": "human",
+            "house": "chand",
+            "name": "1st Almora Moonblades",
+            "type": "infantry",
+            "coord": {
+                "q": 25,
+                "r": 12
+            },
+            "attachCommander": true
+        },
+        {
+            "culture": "human",
+            "house": "chand",
+            "name": "Champawat Ridge Riders",
+            "type": "ranged",
+            "coord": {
+                "q": 24,
+                "r": 15
+            },
+            "attachCommander": false
+        },
+        {
+            "culture": "human",
+            "house": "kuninda",
+            "name": "1st Mayapuri Gatekeepers",
+            "type": "infantry",
+            "coord": {
+                "q": 6,
+                "r": 18
+            },
+            "attachCommander": true
+        },
+        {
+            "culture": "human",
+            "house": "kuninda",
+            "name": "Govishana River Guard",
+            "type": "heavy",
+            "coord": {
+                "q": 21,
+                "r": 18
+            },
+            "attachCommander": false
+        }
+    ],
+    "skirmishSpawns": {
+        "sideA": [
+            {
+                "type": "infantry",
+                "coord": {
+                    "q": 8,
+                    "r": 15
+                },
+                "attachCommander": true
+            },
+            {
+                "type": "heavy",
+                "coord": {
+                    "q": 8,
+                    "r": 14
+                },
+                "attachCommander": false
+            },
+            {
+                "type": "ranged",
+                "coord": {
+                    "q": 7,
+                    "r": 15
+                },
+                "attachCommander": false
+            }
+        ],
+        "sideB": [
+            {
+                "type": "infantry",
+                "coord": {
+                    "q": 12,
+                    "r": 15
+                },
+                "attachCommander": true
+            },
+            {
+                "type": "heavy",
+                "coord": {
+                    "q": 11,
+                    "r": 16
+                },
+                "attachCommander": false
+            },
+            {
+                "type": "ranged",
+                "coord": {
+                    "q": 13,
+                    "r": 15
+                },
+                "attachCommander": false
+            }
+        ]
+    }
+}

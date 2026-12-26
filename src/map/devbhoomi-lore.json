@@ -1,0 +1,225 @@
+{
+    "upgrades": {
+        "keep": {
+            "name": "Garh Keep",
+            "subtitle": "Timber-and-stone citadel core & local taxation"
+        },
+        "military": {
+            "name": "Sainik Akhada",
+            "subtitle": "Muster yards, armories, and elite regiment training"
+        },
+        "economy": {
+            "name": "Bhandar & Haat",
+            "subtitle": "Hill grain stores, metalworks, and trade tolls"
+        },
+        "fortification": {
+            "name": "Burj Ramparts",
+            "subtitle": "Stepped stone bastions and defensive watchtowers"
+        }
+    },
+    "provinces": {
+        "barahat": {
+            "epithet": "Capital of House Paurava",
+            "category": "Capital",
+            "lore": "Ancient seat of Uttarkashi along the upper Bhagirathi, fortified with quake-resistant Koti Banal timber-and-stone walls guarding the high gorge roads."
+        },
+        "harsil": {
+            "epithet": "Deodar Alpine Outpost",
+            "category": "Stronghold",
+            "lore": "A crisp cedar-ringed garrison high in the Bhagirathi valley, watching the northern mountain passes and storing grain in raised timber kothars."
+        },
+        "chakrata": {
+            "epithet": "Jaunsar Ridge Bastion",
+            "category": "Stronghold",
+            "lore": "Carved deodar halls and rough stone palisades crowning the wooded western ridges overlooking the Tons and Yamuna borderlands."
+        },
+        "lakhamandal": {
+            "epithet": "Shrine-Town of the Yamuna Gorge",
+            "category": "Shrine-Fort",
+            "lore": "Revered for its ancient carved Nagara temple and stone steles, tradition ties these rocky terraces to the Pandavas' storied house of lac."
+        },
+        "tehri": {
+            "epithet": "Fortress of the River Tongue",
+            "category": "Stronghold",
+            "lore": "The walled old darbar seated where the Bhagirathi and Bhilangana meet, controlling the middle river bridges and routes south to Devprayag."
+        },
+        "joshimath": {
+            "epithet": "Capital of House Katyuri",
+            "category": "Capital",
+            "lore": "Known as Jyotirmath, this austere alpine stronghold anchors the high crossroads linking the Badrinath trail to the eastern Dhauliganga passes."
+        },
+        "badrinath": {
+            "epithet": "High-Alaknanda Sanctuary",
+            "category": "Shrine-Fort",
+            "lore": "A storied tiered temple-citadel framed by twin peaks and steaming Tapt Kund springs, drawing pilgrims and caravan tolls across the glacial heights."
+        },
+        "kedarnath": {
+            "epithet": "Granite Citadel of the Peaks",
+            "category": "Shrine-Fort",
+            "lore": "A monumental grey-granite Rekha-Nagara temple rising above the Mandakini scree—built thick and austere to outlast fierce Himalayan winters."
+        },
+        "tapovan": {
+            "epithet": "Hot-Spring Pass Watch",
+            "category": "Stronghold",
+            "lore": "A rocky pass bastion built around geothermal kund springs in the Dhauliganga gorge, guarding the steep high-altitude flank toward Kumaon."
+        },
+        "mana": {
+            "epithet": "Northern Beacon Gate",
+            "category": "Stronghold",
+            "lore": "Wind-scoured stone dwellings and a fire-beacon tower guarding the remote northern trade corridor above the Alaknanda headwaters."
+        },
+        "chandpur_garh": {
+            "epithet": "Capital of House Panwar",
+            "category": "Capital",
+            "lore": "The famed ridge-top citadel overlooking the upper valley from which the fifty-two scattered garhs of Garhwal were first drawn under one banner."
+        },
+        "rudraprayag": {
+            "epithet": "Fork of Alaknanda & Mandakini",
+            "category": "Shrine-Fort",
+            "lore": "A steep promontory fortress above foaming confluences, commanding the primary mountain road climbing north toward Kedarnath."
+        },
+        "karnaprayag": {
+            "epithet": "Eastern Bridgehead of Garhwal",
+            "category": "Stronghold",
+            "lore": "Fortified stone bridge and twin courtyard shrines guarding the Alaknanda–Pindar sangam where central Garhwal meets the eastern hill routes."
+        },
+        "devalgarh": {
+            "epithet": "Ancestral Seat of the Panwars",
+            "category": "Stronghold",
+            "lore": "Historic royal ridge seat housing carved deodar verandahs and Devi shrines before the court expanded down into the broader Srinagar valley."
+        },
+        "srinagar": {
+            "epithet": "Valley Darbar of Garhwal",
+            "category": "Stronghold",
+            "lore": "A broad Alaknanda valley capital of colonnaded royal palaces, river ghats, and prosperous hill commerce feeding the central kingdom."
+        },
+        "pauri": {
+            "epithet": "Crown Ridge Watch-Keep",
+            "category": "Stronghold",
+            "lore": "A high, windswept central ridge outpost offering sweeping sightlines across the middle river valleys and the snowy Himalayan wall beyond."
+        },
+        "almora": {
+            "epithet": "Capital of House Chand",
+            "category": "Capital",
+            "lore": "Perched along a horseshoe ridge in central Kumaon, slate-roofed palaces of the Chand court govern terraced hills and eastern iron trade."
+        },
+        "bageshwar": {
+            "epithet": "Bagnath Confluence Market",
+            "category": "Shrine-Fort",
+            "lore": "Where the Saryu and Gomti meet beneath carved stone shikharas, historic river fairs turn this temple town into Kumaon's vital crossroads."
+        },
+        "ranikhet": {
+            "epithet": "Pine & Buransh Ridge Manor",
+            "category": "Stronghold",
+            "lore": "A forested stone-and-timber manor surrounded by pines and rhododendron groves, securing the western flank leading into Almora."
+        },
+        "champawat": {
+            "epithet": "Old Moon-Capital",
+            "category": "Stronghold",
+            "lore": "Earliest royal seat of the Chand dynasty, anchored by the walled Rajbunga citadel and intricately sculpted Baleshwar stone temples."
+        },
+        "pithoragarh": {
+            "epithet": "Citadel of the Soar Valley",
+            "category": "Stronghold",
+            "lore": "A heavy square hilltop fortress dominating the fertile Soar basin and shielding Kumaon's eastern frontier passes."
+        },
+        "askot": {
+            "epithet": "Rajbar Gorge Watch",
+            "category": "Stronghold",
+            "lore": "Precariously terraced over the steep Kali–Gori gorge, this narrow stone-and-beacon keep watches the easternmost mountain trails."
+        },
+        "haridwar": {
+            "epithet": "Capital of House Kuninda",
+            "category": "Capital",
+            "lore": "Ancient Mayapuri—great river gateway where the Ganga meets the plains, commanding pilgrim ghats, trade revenue, and the southern climb."
+        },
+        "kalsi": {
+            "epithet": "Edict-Town of the Foothills",
+            "category": "Stronghold",
+            "lore": "Guarding the western Yamuna–Tons entry, Kalsi safeguards the famed inscribed Ashokan rock edict carved with its ancient elephant emblem."
+        },
+        "kalunga": {
+            "epithet": "Defiant Nalapani Ridge Fort",
+            "category": "Stronghold",
+            "lore": "A steep rubble-and-palisade hilltop stockade above the Doon valley, remembered across the hills for fierce, unyielding siege defense."
+        },
+        "rishikesh": {
+            "epithet": "Sacred Gorge Crossing",
+            "category": "Shrine-Fort",
+            "lore": "Chhatri bathing ghats, stone dharmashalas, and a swaying jhula bridge standing where the rushing Ganga exits the foothills."
+        },
+        "kotdwar": {
+            "epithet": "Southern Gate of Garhwal",
+            "category": "Stronghold",
+            "lore": "Literally 'Gate of the Fort'—a fortified double-arched Khoh river pass commanding the vital trade climb up from the southern plains."
+        },
+        "govishana": {
+            "epithet": "Brick Trade-Capital of the Terai",
+            "category": "Stronghold",
+            "lore": "Built of warm baked brick across the flat southern plains, ancient Govishana thrives on merchant guilds, farmland, and rich treasury tolls."
+        },
+        "devprayag": {
+            "epithet": "Crown Seat of the Sangam",
+            "category": "Crown Seat",
+            "lore": "Where the Bhagirathi and Alaknanda merge to form the Ganga—he who holds these sacred stepped ghats claims sovereignty over all Devbhoomi."
+        }
+    },
+    "units": {
+        "katyuri": {
+            "infantry": "High-altitude alpine swordsmen wielding straight khadga blades and iron-rimmed trishul shields.",
+            "ranged": "Cold-weather pass archers draped in heavy wool, holding steep rocky defiles with steady volley fire.",
+            "heavy": "Scale-armored temple guards armed with long iron trishul polearms to halt charges at narrow ledges.",
+            "signature": "Elite Shikhara Stoneguards carrying tower pavises and parashu halberds—immovable defenders of mountain shrines."
+        },
+        "panwar": {
+            "infantry": "Disciplined Chandpur bhala spearmen drilled to form tight interlocking shield-lines along cliff roads.",
+            "ranged": "Royal Garhwali hill archers clad in quilted coats and lamellar shoulder guards for sustained siege harassment.",
+            "heavy": "Fortress-breakers wielding flanged steel gurz maces beneath tall arched solar shields.",
+            "signature": "Garhwal Champions bearing broad straight khanda swords and gilded sun-disc shields, honored as the royal vanguard."
+        },
+        "chand": {
+            "infantry": "Almora Moonblades wielding forward-curved Himalayan warblades beneath crescent-marked dhal shields.",
+            "ranged": "Nimble Kumaoni ridge archers seasoned across terraced hills and rhododendron ridgelines.",
+            "heavy": "Iron-clad royal guards swinging heavy pole-cleavers to anchor eastern frontier battles.",
+            "signature": "Kumaon Ridge Rangers—armored skirmish bowmen carrying backup khukris for fast flanking fire."
+        },
+        "kuninda": {
+            "infantry": "Foothill paidal defenders armed with broad leaf-bladed asi swords and tall curved lotus shields.",
+            "ranged": "River-valley archers guarding bridges, ghats, and southern plain approaches with crisp long-range volleys.",
+            "heavy": "Gate-guard veterans wielding heavy ribbed gada battle-maces forged to hold stone pass arches.",
+            "signature": "Mayapuri Wardens bearing gleaming kunta glaives and tall gate shields, sworn to hold the southern threshold."
+        },
+        "paurava": {
+            "infantry": "Western gorge swordsmen armed with curved talwars and bossed dhal shields, drilled for rugged forest skirmishing.",
+            "ranged": "Cedar-hill teerandaz archers firing composite horn-and-yew bows from steep wooded slopes.",
+            "heavy": "Kulah-khud armored shock guards carrying broad crescent tabar axes built to crack ridge-fort gates.",
+            "signature": "Veteran Gorge Dhanurdhar marksmen in steel breastplates, pairing swift mountain mobility with armored bow volleys."
+        }
+    },
+    "heroes": {
+        "vishnuvarman": {
+            "title": "King of Brahmapura",
+            "bio": "A Paurava king of Brahmapura, remembered through copper-plate grants."
+        },
+        "madho_singh": {
+            "title": "General of the Western Marches",
+            "bio": "A celebrated Garhwali warrior-engineer remembered in hill ballads for daring mountain campaigns and bringing water through rock to the terraces of Maletha."
+        },
+        "ajay_pal": {
+            "title": "Unifier of the Fifty-Two Garhs",
+            "bio": "A resolute Panwar sovereign celebrated for knitting rival valley chiefdoms into a unified Garhwal realm centered on Devalgarh and Srinagar."
+        },
+        "vasu_dev": {
+            "title": "Founder of the High Realm",
+            "bio": "Early-medieval ruler associated with Joshimath and the classic Katyuri era of soaring stone shikharas and fortified alpine passes."
+        },
+        "bhishma_chand": {
+            "title": "Builder of Almora's Citadel",
+            "bio": "Resolute Chand sovereign who chose the ridge of Almora as his seat, fortifying eastern Kumaon's hill passes and moon-bannered keeps."
+        },
+        "amoghabhuti": {
+            "title": "King of the Southern Gates",
+            "bio": "Celebrated ancient Kuninda monarch whose finely minted lotus-and-deer coinage once linked Himalayan valleys to the rich plains below."
+        }
+    }
+}

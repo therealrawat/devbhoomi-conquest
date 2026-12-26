@@ -1,0 +1,636 @@
+{
+    "id": "valoria-v1",
+    "name": "The Shattered Reach of Valoria",
+    "version": 1,
+    "orientation": "pointy-top",
+    "coordinateSystem": "axial",
+    "offsetToAxial": "q = col - Math.floor(row / 2); r = row",
+    "cols": 20,
+    "rows": 16,
+    "conquestTarget": 8,
+    "incomeNote": "bonusIncome stores province-specialty bonuses only; economy.ts adds Capital (+25G/+15M/+10I) via isCapital and Crown Seat (+40G/+10M/+15I) via isCrownSeat.",
+    "provinceLegend": {
+        ".": null,
+        "S": "skallhaven",
+        "R": "rimecove",
+        "D": "dun_brund",
+        "V": "redvein",
+        "E": "elenath",
+        "M": "mossvale",
+        "H": "highcross",
+        "L": "millhaven",
+        "I": "ironcrag",
+        "G": "gatewatch",
+        "K": "duskveil",
+        "O": "oathbridge"
+    },
+    "terrainLegend": {
+        "~": "water",
+        "p": "plains",
+        "c": "coast",
+        "f": "forest",
+        "h": "hills",
+        "m": "mountains",
+        "r": "river_crossing"
+    },
+    "provinceRows": [
+        "....................",
+        "..RRRR..III...EEE...",
+        ".RRRRRRIIIII.EEEEE..",
+        ".SSSSRRIIIIIEEEEEM..",
+        ".SSSSS.IIII..EEMMMM.",
+        ".SSSSS..OOO..MMMMMM.",
+        "..SSGG..OOO..MMMMK..",
+        "...GGGGOOOOOKKKKKK..",
+        "...GGGGOOOOOKKKKK...",
+        "..VGGGG.OOO..KKKK...",
+        ".VVVVVVOOO..LLLLL...",
+        ".VVVVVV..O.LLLLLL...",
+        ".DDDVVV..HHHHLLL....",
+        ".DDDDD...HHHHHH.....",
+        "..DDDD....HHHH......",
+        "...................."
+    ],
+    "terrainRows": [
+        "~~~~~~~~~~~~~~~~~~~~",
+        "~~cccc~~hhh~~~fff~~~",
+        "~ccccchhmhhh~hffff~~",
+        "~cchhchphmhhpfffff~~",
+        "~cchhp~hmhp~~ffffff~",
+        "~cchhp~~prp~~ffffff~",
+        "~~chmh~~hph~~fffff~~",
+        "~~~mhmhrprprfffpff~~",
+        "~~~mhmhpppprfffpp~~~",
+        "~~mmhmm~ppp~~ffpp~~~",
+        "~hmmmhhrpp~~ppppp~~~",
+        "~hmmmhh~~r~ppppph~~~",
+        "~mmmhmh~~rppppph~~~~",
+        "~mmmmm~~~pppppp~~~~~",
+        "~~mmhh~~~~ppph~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~"
+    ],
+    "provinces": [
+        {
+            "id": "skallhaven",
+            "name": "Skallhaven",
+            "isCapital": true,
+            "isCrownSeat": false,
+            "originalCulture": "raider",
+            "hubColRow": {
+                "col": 2,
+                "row": 4
+            },
+            "hubCoord": {
+                "q": 0,
+                "r": 4
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 1,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "rimecove",
+            "name": "Rimecove",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "raider",
+            "hubColRow": {
+                "col": 3,
+                "row": 2
+            },
+            "hubCoord": {
+                "q": 2,
+                "r": 2
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 15,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "dun_brund",
+            "name": "Dun-Brund",
+            "isCapital": true,
+            "isCrownSeat": false,
+            "originalCulture": "dwarf",
+            "hubColRow": {
+                "col": 3,
+                "row": 13
+            },
+            "hubCoord": {
+                "q": -3,
+                "r": 13
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 1,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "redvein",
+            "name": "Redvein",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "dwarf",
+            "hubColRow": {
+                "col": 3,
+                "row": 10
+            },
+            "hubCoord": {
+                "q": -2,
+                "r": 10
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 15
+            }
+        },
+        {
+            "id": "elenath",
+            "name": "Elenath",
+            "isCapital": true,
+            "isCrownSeat": false,
+            "originalCulture": "elf",
+            "hubColRow": {
+                "col": 15,
+                "row": 2
+            },
+            "hubCoord": {
+                "q": 14,
+                "r": 2
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 1,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "mossvale",
+            "name": "Mossvale",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "elf",
+            "hubColRow": {
+                "col": 16,
+                "row": 5
+            },
+            "hubCoord": {
+                "q": 14,
+                "r": 5
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 10,
+                "manpower": 0,
+                "iron": 10
+            }
+        },
+        {
+            "id": "highcross",
+            "name": "Highcross",
+            "isCapital": true,
+            "isCrownSeat": false,
+            "originalCulture": "human",
+            "hubColRow": {
+                "col": 12,
+                "row": 13
+            },
+            "hubCoord": {
+                "q": 6,
+                "r": 13
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 1,
+                "economy": 0,
+                "fortification": 1
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "millhaven",
+            "name": "Millhaven",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": "human",
+            "hubColRow": {
+                "col": 14,
+                "row": 11
+            },
+            "hubCoord": {
+                "q": 9,
+                "r": 11
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 20,
+                "iron": 0
+            }
+        },
+        {
+            "id": "ironcrag",
+            "name": "Ironcrag",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": null,
+            "hubColRow": {
+                "col": 9,
+                "row": 2
+            },
+            "hubCoord": {
+                "q": 8,
+                "r": 2
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "gatewatch",
+            "name": "Gatewatch",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": null,
+            "hubColRow": {
+                "col": 4,
+                "row": 7
+            },
+            "hubCoord": {
+                "q": 1,
+                "r": 7
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "duskveil",
+            "name": "Duskveil",
+            "isCapital": false,
+            "isCrownSeat": false,
+            "originalCulture": null,
+            "hubColRow": {
+                "col": 14,
+                "row": 8
+            },
+            "hubCoord": {
+                "q": 10,
+                "r": 8
+            },
+            "buildings": {
+                "keep": 1,
+                "military": 0,
+                "economy": 0,
+                "fortification": 0
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 0
+            }
+        },
+        {
+            "id": "oathbridge",
+            "name": "Oathbridge",
+            "isCapital": false,
+            "isCrownSeat": true,
+            "originalCulture": null,
+            "hubColRow": {
+                "col": 9,
+                "row": 7
+            },
+            "hubCoord": {
+                "q": 6,
+                "r": 7
+            },
+            "buildings": {
+                "keep": 2,
+                "military": 0,
+                "economy": 0,
+                "fortification": 2
+            },
+            "bonusIncome": {
+                "gold": 0,
+                "manpower": 0,
+                "iron": 0
+            }
+        }
+    ],
+    "initialLegions": [
+        {
+            "culture": "raider",
+            "name": "1st Frostfang Warband",
+            "type": "infantry",
+            "coord": {
+                "q": 0,
+                "r": 4
+            },
+            "attachCommander": true
+        },
+        {
+            "culture": "raider",
+            "name": "Rimecove Raiders",
+            "type": "infantry",
+            "coord": {
+                "q": 2,
+                "r": 2
+            },
+            "attachCommander": false
+        },
+        {
+            "culture": "dwarf",
+            "name": "1st Ironhearth Guard",
+            "type": "infantry",
+            "coord": {
+                "q": -3,
+                "r": 13
+            },
+            "attachCommander": true
+        },
+        {
+            "culture": "dwarf",
+            "name": "Redvein Picks",
+            "type": "infantry",
+            "coord": {
+                "q": -2,
+                "r": 10
+            },
+            "attachCommander": false
+        },
+        {
+            "culture": "elf",
+            "name": "1st Silverwood Host",
+            "type": "infantry",
+            "coord": {
+                "q": 14,
+                "r": 2
+            },
+            "attachCommander": true
+        },
+        {
+            "culture": "elf",
+            "name": "Mossvale Watch",
+            "type": "infantry",
+            "coord": {
+                "q": 14,
+                "r": 5
+            },
+            "attachCommander": false
+        },
+        {
+            "culture": "human",
+            "name": "1st Sunmeadow Levy",
+            "type": "infantry",
+            "coord": {
+                "q": 6,
+                "r": 13
+            },
+            "attachCommander": true
+        },
+        {
+            "culture": "human",
+            "name": "Millhaven Spears",
+            "type": "infantry",
+            "coord": {
+                "q": 9,
+                "r": 11
+            },
+            "attachCommander": false
+        }
+    ],
+    "skirmishSpawns": {
+        "sideA": [
+            {
+                "type": "infantry",
+                "coord": {
+                    "q": 4,
+                    "r": 7
+                },
+                "attachCommander": true
+            },
+            {
+                "type": "heavy",
+                "coord": {
+                    "q": 4,
+                    "r": 8
+                },
+                "attachCommander": false
+            },
+            {
+                "type": "ranged",
+                "coord": {
+                    "q": 3,
+                    "r": 8
+                },
+                "attachCommander": false
+            }
+        ],
+        "sideB": [
+            {
+                "type": "infantry",
+                "coord": {
+                    "q": 8,
+                    "r": 7
+                },
+                "attachCommander": true
+            },
+            {
+                "type": "heavy",
+                "coord": {
+                    "q": 6,
+                    "r": 8
+                },
+                "attachCommander": false
+            },
+            {
+                "type": "ranged",
+                "coord": {
+                    "q": 7,
+                    "r": 8
+                },
+                "attachCommander": false
+            }
+        ]
+    },
+    "roads": [
+        [
+            {
+                "q": 0,
+                "r": 4
+            },
+            {
+                "q": 1,
+                "r": 7
+            },
+            {
+                "q": -3,
+                "r": 13
+            }
+        ],
+        [
+            {
+                "q": 0,
+                "r": 4
+            },
+            {
+                "q": 8,
+                "r": 2
+            },
+            {
+                "q": 14,
+                "r": 2
+            }
+        ],
+        [
+            {
+                "q": 1,
+                "r": 7
+            },
+            {
+                "q": 6,
+                "r": 7
+            }
+        ],
+        [
+            {
+                "q": 8,
+                "r": 2
+            },
+            {
+                "q": 6,
+                "r": 7
+            }
+        ],
+        [
+            {
+                "q": 14,
+                "r": 2
+            },
+            {
+                "q": 10,
+                "r": 8
+            },
+            {
+                "q": 6,
+                "r": 13
+            }
+        ],
+        [
+            {
+                "q": 10,
+                "r": 8
+            },
+            {
+                "q": 6,
+                "r": 7
+            }
+        ],
+        [
+            {
+                "q": 6,
+                "r": 13
+            },
+            {
+                "q": 6,
+                "r": 7
+            }
+        ]
+    ],
+    "regionLabels": [
+        {
+            "label": "Frostfang Reach",
+            "coord": {
+                "q": 2,
+                "r": 0
+            }
+        },
+        {
+            "label": "Silverwood",
+            "coord": {
+                "q": 16,
+                "r": 0
+            }
+        },
+        {
+            "label": "Anvilspine",
+            "coord": {
+                "q": -5,
+                "r": 15
+            }
+        },
+        {
+            "label": "Sunmeadows",
+            "coord": {
+                "q": 8,
+                "r": 15
+            }
+        }
+    ]
+}
